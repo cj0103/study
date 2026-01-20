@@ -1,0 +1,806 @@
+{
+  "三年级上册": {
+    "选择题": [
+      {
+        "id": "choice_001",
+        "type": "word_meaning",
+        "question": "早上好",
+        "options": ["Good night", "Good morning", "Good afternoon", "Good evening"],
+        "answer": "B",
+        "word": "morning"
+      },
+      {
+        "id": "choice_002",
+        "type": "word_meaning",
+        "question": "下午好",
+        "options": ["Good morning", "Good afternoon", "Good night", "Goodbye"],
+        "answer": "B",
+        "word": "afternoon"
+      },
+      {
+        "id": "choice_003",
+        "type": "word_meaning",
+        "question": "晚安",
+        "options": ["Good morning", "Good afternoon", "Good night", "Good evening"],
+        "answer": "C",
+        "word": "night"
+      },
+      {
+        "id": "choice_004",
+        "type": "word_meaning",
+        "question": "你叫什么名字？",
+        "options": ["How are you?", "What's your name?", "How old are you?", "Where are you?"],
+        "answer": "B",
+        "word": "name"
+      },
+      {
+        "id": "choice_005",
+        "type": "word_meaning",
+        "question": "你几岁了？",
+        "options": ["What's your name?", "How are you?", "How old are you?", "Where are you from?"],
+        "answer": "C",
+        "word": "old"
+      },
+      {
+        "id": "choice_006",
+        "type": "word_meaning",
+        "question": "我是一个男孩",
+        "options": ["girl", "boy", "woman", "man"],
+        "answer": "B",
+        "word": "boy"
+      },
+      {
+        "id": "choice_007",
+        "type": "word_meaning",
+        "question": "我是一个女孩",
+        "options": ["boy", "girl", "man", "woman"],
+        "answer": "A",
+        "word": "girl"
+      },
+      {
+        "id": "choice_008",
+        "type": "word_meaning",
+        "question": "妈妈",
+        "options": ["father", "mother", "brother", "sister"],
+        "answer": "B",
+        "word": "mother"
+      },
+      {
+        "id": "choice_009",
+        "type": "word_meaning",
+        "question": "爸爸",
+        "options": ["mother", "father", "sister", "brother"],
+        "answer": "B",
+        "word": "father"
+      },
+      {
+        "id": "choice_010",
+        "type": "word_meaning",
+        "question": "哥哥或弟弟",
+        "options": ["sister", "brother", "father", "mother"],
+        "answer": "B",
+        "word": "brother"
+      },
+      {
+        "id": "choice_011",
+        "type": "word_meaning",
+        "question": "姐姐或妹妹",
+        "options": ["brother", "sister", "mother", "father"],
+        "answer": "B",
+        "word": "sister"
+      },
+      {
+        "id": "choice_012",
+        "type": "word_meaning",
+        "question": "红色",
+        "options": ["blue", "green", "red", "yellow"],
+        "answer": "C",
+        "word": "red"
+      },
+      {
+        "id": "choice_013",
+        "type": "word_meaning",
+        "question": "黄色",
+        "options": ["red", "blue", "yellow", "green"],
+        "answer": "C",
+        "word": "yellow"
+      },
+      {
+        "id": "choice_014",
+        "type": "word_meaning",
+        "question": "蓝色",
+        "options": ["green", "yellow", "blue", "white"],
+        "answer": "C",
+        "word": "blue"
+      },
+      {
+        "id": "choice_015",
+        "type": "word_meaning",
+        "question": "绿色",
+        "options": ["blue", "red", "green", "black"],
+        "answer": "C",
+        "word": "green"
+      },
+      {
+        "id": "choice_016",
+        "type": "word_meaning",
+        "question": "白色",
+        "options": ["black", "white", "brown", "pink"],
+        "answer": "B",
+        "word": "white"
+      },
+      {
+        "id": "choice_017",
+        "type": "word_meaning",
+        "question": "黑色",
+        "options": ["white", "black", "orange", "purple"],
+        "answer": "B",
+        "word": "black"
+      },
+      {
+        "id": "choice_018",
+        "type": "word_meaning",
+        "question": "橙色",
+        "options": ["purple", "pink", "orange", "brown"],
+        "answer": "C",
+        "word": "orange"
+      },
+      {
+        "id": "choice_019",
+        "type": "word_meaning",
+        "question": "粉色",
+        "options": ["orange", "purple", "pink", "grey"],
+        "answer": "C",
+        "word": "pink"
+      },
+      {
+        "id": "choice_020",
+        "type": "word_meaning",
+        "question": "紫色",
+        "options": ["pink", "brown", "purple", "grey"],
+        "answer": "C",
+        "word": "purple"
+      },
+      {
+        "id": "choice_021",
+        "type": "word_meaning",
+        "question": "一",
+        "options": ["two", "three", "one", "four"],
+        "answer": "C",
+        "word": "one"
+      },
+      {
+        "id": "choice_022",
+        "type": "word_meaning",
+        "question": "二",
+        "options": ["one", "two", "three", "five"],
+        "answer": "B",
+        "word": "two"
+      },
+      {
+        "id": "choice_023",
+        "type": "word_meaning",
+        "question": "三",
+        "options": ["two", "three", "four", "six"],
+        "answer": "B",
+        "word": "three"
+      },
+      {
+        "id": "choice_024",
+        "type": "word_meaning",
+        "question": "四",
+        "options": ["three", "four", "five", "seven"],
+        "answer": "B",
+        "word": "four"
+      },
+      {
+        "id": "choice_025",
+        "type": "word_meaning",
+        "question": "五",
+        "options": ["four", "five", "six", "eight"],
+        "answer": "B",
+        "word": "five"
+      },
+      {
+        "id": "choice_026",
+        "type": "word_meaning",
+        "question": "六",
+        "options": ["five", "six", "seven", "nine"],
+        "answer": "B",
+        "word": "six"
+      },
+      {
+        "id": "choice_027",
+        "type": "word_meaning",
+        "question": "七",
+        "options": ["six", "seven", "eight", "ten"],
+        "answer": "B",
+        "word": "seven"
+      },
+      {
+        "id": "choice_028",
+        "type": "word_meaning",
+        "question": "八",
+        "options": ["seven", "eight", "nine", "ten"],
+        "answer": "B",
+        "word": "eight"
+      },
+      {
+        "id": "choice_029",
+        "type": "word_meaning",
+        "question": "九",
+        "options": ["eight", "nine", "ten", "eleven"],
+        "answer": "B",
+        "word": "nine"
+      },
+      {
+        "id": "choice_030",
+        "type": "word_meaning",
+        "question": "十",
+        "options": ["nine", "ten", "eleven", "twelve"],
+        "answer": "B",
+        "word": "ten"
+      },
+      {
+        "id": "choice_031",
+        "type": "sentence_context",
+        "question": "I am ___ years old.",
+        "options": ["fine", "nice", "old", "good"],
+        "answer": "C",
+        "word": "old"
+      },
+      {
+        "id": "choice_032",
+        "type": "sentence_context",
+        "question": "___ to meet you!",
+        "options": ["Nice", "Good", "Fine", "Well"],
+        "answer": "A",
+        "word": "nice"
+      },
+      {
+        "id": "choice_033",
+        "type": "sentence_context",
+        "question": "What's your ___?",
+        "options": ["name", "old", "fine", "nice"],
+        "answer": "A",
+        "word": "name"
+      },
+      {
+        "id": "choice_034",
+        "type": "sentence_context",
+        "question": "How are you? I'm ___, thank you.",
+        "options": ["fine", "name", "old", "nice"],
+        "answer": "A",
+        "word": "fine"
+      },
+      {
+        "id": "choice_035",
+        "type": "sentence_context",
+        "question": "This is my ___.",
+        "options": ["sister", "fine", "name", "old"],
+        "answer": "A",
+        "word": "sister"
+      },
+      {
+        "id": "choice_036",
+        "type": "sentence_context",
+        "question": "I have a new ___.",
+        "options": ["friend", "fine", "nice", "old"],
+        "answer": "A",
+        "word": "friend"
+      },
+      {
+        "id": "choice_037",
+        "type": "sentence_context",
+        "question": "I like to ___ books.",
+        "options": ["read", "fine", "name", "nice"],
+        "answer": "A",
+        "word": "read"
+      },
+      {
+        "id": "choice_038",
+        "type": "sentence_context",
+        "question": "I can ___ a bike.",
+        "options": ["ride", "read", "name", "fine"],
+        "answer": "A",
+        "word": "ride"
+      },
+      {
+        "id": "choice_039",
+        "type": "sentence_context",
+        "question": "Let's ___ to school.",
+        "options": ["go", "fine", "old", "nice"],
+        "answer": "A",
+        "word": "go"
+      },
+      {
+        "id": "choice_040",
+        "type": "sentence_context",
+        "question": "I have an ___.",
+        "options": ["apple", "go", "read", "fine"],
+        "answer": "A",
+        "word": "apple"
+      },
+      {
+        "id": "choice_041",
+        "type": "sentence_context",
+        "question": "I have a yellow ___.",
+        "options": ["banana", "read", "fine", "name"],
+        "answer": "A",
+        "word": "banana"
+      },
+      {
+        "id": "choice_042",
+        "type": "sentence_context",
+        "question": "The ___ is red.",
+        "options": ["ball", "go", "read", "fine"],
+        "answer": "A",
+        "word": "ball"
+      },
+      {
+        "id": "choice_043",
+        "type": "sentence_context",
+        "question": "I have a new ___.",
+        "options": ["bag", "go", "read", "fine"],
+        "answer": "A",
+        "word": "bag"
+      },
+      {
+        "id": "choice_044",
+        "type": "sentence_context",
+        "question": "Where is the ___?",
+        "options": ["cat", "go", "read", "fine"],
+        "answer": "A",
+        "word": "cat"
+      },
+      {
+        "id": "choice_045",
+        "type": "sentence_context",
+        "question": "I have a little ___.",
+        "options": ["dog", "go", "read", "fine"],
+        "answer": "A",
+        "word": "dog"
+      },
+      {
+        "id": "choice_046",
+        "type": "sentence_context",
+        "question": "Look at the ___.",
+        "options": ["bird", "go", "read", "fine"],
+        "answer": "A",
+        "word": "bird"
+      },
+      {
+        "id": "choice_047",
+        "type": "sentence_context",
+        "question": "I can ___ very well.",
+        "options": ["swim", "go", "read", "fine"],
+        "answer": "A",
+        "word": "swim"
+      },
+      {
+        "id": "choice_048",
+        "type": "sentence_context",
+        "question": "I like to ___ a song.",
+        "options": ["sing", "go", "read", "fine"],
+        "answer": "A",
+        "word": "sing"
+      },
+      {
+        "id": "choice_049",
+        "type": "sentence_context",
+        "question": "___ down, please.",
+        "options": ["Sit", "Go", "Read", "Swim"],
+        "answer": "A",
+        "word": "sit"
+      },
+      {
+        "id": "choice_050",
+        "type": "sentence_context",
+        "question": "___ up, please.",
+        "options": ["Stand", "Go", "Read", "Swim"],
+        "answer": "A",
+        "word": "stand"
+      },
+      {
+        "id": "choice_051",
+        "type": "sentence_context",
+        "question": "Please ___ the door.",
+        "options": ["open", "go", "read", "fine"],
+        "answer": "A",
+        "word": "open"
+      },
+      {
+        "id": "choice_052",
+        "type": "sentence_context",
+        "question": "Please ___ the door.",
+        "options": ["close", "go", "read", "fine"],
+        "answer": "A",
+        "word": "close"
+      },
+      {
+        "id": "choice_053",
+        "type": "sentence_context",
+        "question": "I go to school by ___.",
+        "options": ["bus", "go", "read", "fine"],
+        "answer": "A",
+        "word": "bus"
+      },
+      {
+        "id": "choice_054",
+        "type": "sentence_context",
+        "question": "I go to school by ___.",
+        "options": ["bike", "go", "read", "fine"],
+        "answer": "A",
+        "word": "bike"
+      },
+      {
+        "id": "choice_055",
+        "type": "sentence_context",
+        "question": "Where is the ___?",
+        "options": ["school", "go", "read", "fine"],
+        "answer": "A",
+        "word": "school"
+      },
+      {
+        "id": "choice_056",
+        "type": "sentence_context",
+        "question": "The ___ is very big.",
+        "options": ["playground", "go", "read", "fine"],
+        "answer": "A",
+        "word": "playground"
+      },
+      {
+        "id": "choice_057",
+        "type": "sentence_context",
+        "question": "I have a new ___.",
+        "options": ["pencil", "go", "read", "fine"],
+        "answer": "A",
+        "word": "pencil"
+      },
+      {
+        "id": "choice_058",
+        "type": "sentence_context",
+        "question": "I have a new ___.",
+        "options": ["book", "go", "read", "fine"],
+        "answer": "A",
+        "word": "book"
+      },
+      {
+        "id": "choice_059",
+        "type": "sentence_context",
+        "question": "I can play ___.",
+        "options": ["basketball", "go", "read", "fine"],
+        "answer": "A",
+        "word": "basketball"
+      },
+      {
+        "id": "choice_060",
+        "type": "sentence_context",
+        "question": "I can play ___.",
+        "options": ["football", "go", "read", "fine"],
+        "answer": "A",
+        "word": "football"
+      },
+      {
+        "id": "choice_061",
+        "type": "sentence_context",
+        "question": "I like my ___ teacher.",
+        "options": ["new", "go", "read", "fine"],
+        "answer": "A",
+        "word": "new"
+      },
+      {
+        "id": "choice_062",
+        "type": "sentence_context",
+        "question": "The sky is ___.",
+        "options": ["blue", "go", "read", "fine"],
+        "answer": "A",
+        "word": "blue"
+      },
+      {
+        "id": "choice_063",
+        "type": "sentence_context",
+        "question": "The grass is ___.",
+        "options": ["green", "go", "read", "fine"],
+        "answer": "A",
+        "word": "green"
+      },
+      {
+        "id": "choice_064",
+        "type": "sentence_context",
+        "question": "The sun is ___.",
+        "options": ["yellow", "go", "read", "fine"],
+        "answer": "A",
+        "word": "yellow"
+      },
+      {
+        "id": "choice_065",
+        "type": "sentence_context",
+        "question": "The snow is ___.",
+        "options": ["white", "go", "read", "fine"],
+        "answer": "A",
+        "word": "white"
+      },
+      {
+        "id": "choice_066",
+        "type": "sentence_context",
+        "question": "The night is ___.",
+        "options": ["black", "go", "read", "fine"],
+        "answer": "A",
+        "word": "black"
+      },
+      {
+        "id": "choice_067",
+        "type": "sentence_context",
+        "question": "The orange is ___.",
+        "options": ["orange", "go", "read", "fine"],
+        "answer": "A",
+        "word": "orange"
+      },
+      {
+        "id": "choice_068",
+        "type": "sentence_context",
+        "question": "I like the ___ colour.",
+        "options": ["pink", "go", "read", "fine"],
+        "answer": "A",
+        "word": "pink"
+      },
+      {
+        "id": "choice_069",
+        "type": "sentence_context",
+        "question": "I have a ___ sister.",
+        "options": ["little", "go", "read", "fine"],
+        "answer": "A",
+        "word": "little"
+      },
+      {
+        "id": "choice_070",
+        "type": "sentence_context",
+        "question": "The elephant has a long ___.",
+        "options": ["nose", "go", "read", "fine"],
+        "answer": "A",
+        "word": "nose"
+      },
+      {
+        "id": "choice_071",
+        "type": "pronunciation",
+        "question": "哪个单词发 /aɪ/ 音？",
+        "options": ["cat", "name", "dad", "hat"],
+        "answer": "B",
+        "word": "name"
+      },
+      {
+        "id": "choice_072",
+        "type": "pronunciation",
+        "question": "哪个单词发 /i:/ 音？",
+        "options": ["see", "red", "pen", "ten"],
+        "answer": "A",
+        "word": "see"
+      },
+      {
+        "id": "choice_073",
+        "type": "pronunciation",
+        "question": "哪个单词发 /e/ 音？",
+        "options": ["pen", "see", "name", "bike"],
+        "answer": "A",
+        "word": "pen"
+      },
+      {
+        "id": "choice_074",
+        "type": "pronunciation",
+        "question": "哪个单词发 /a/ 音？",
+        "options": ["cat", "see", "pen", "bike"],
+        "answer": "A",
+        "word": "cat"
+      },
+      {
+        "id": "choice_075",
+        "type": "pronunciation",
+        "question": "哪个单词发 /u:/ 音？",
+        "options": ["zoo", "no", "go", "so"],
+        "answer": "A",
+        "word": "zoo"
+      },
+      {
+        "id": "choice_076",
+        "type": "pronunciation",
+        "question": "哪个单词发 /ʌ/ 音？",
+        "options": ["cup", "see", "pen", "bike"],
+        "answer": "A",
+        "word": "cup"
+      },
+      {
+        "id": "choice_077",
+        "type": "pronunciation",
+        "question": "哪个单词发 /ɔ:/ 音？",
+        "options": ["door", "see", "pen", "bike"],
+        "answer": "A",
+        "word": "door"
+      },
+      {
+        "id": "choice_078",
+        "type": "pronunciation",
+        "question": "哪个单词发 /ɑ:/ 音？",
+        "options": ["car", "see", "pen", "bike"],
+        "answer": "A",
+        "word": "car"
+      },
+      {
+        "id": "choice_079",
+        "type": "pronunciation",
+        "question": "哪个单词发 /ɪ/ 音？",
+        "options": ["fish", "see", "pen", "bike"],
+        "answer": "A",
+        "word": "fish"
+      },
+      {
+        "id": "choice_080",
+        "type": "pronunciation",
+        "question": "哪个单词发 /ɒ/ 音？",
+        "options": ["box", "see", "pen", "bike"],
+        "answer": "A",
+        "word": "box"
+      },
+      {
+        "id": "choice_081",
+        "type": "context_meaning",
+        "question": "What's ___ name? He is Tom.",
+        "options": ["her", "his", "your", "my"],
+        "answer": "B",
+        "word": "his"
+      },
+      {
+        "id": "choice_082",
+        "type": "context_meaning",
+        "question": "___ name is Amy. She is nine.",
+        "options": ["Her", "His", "Your", "My"],
+        "answer": "A",
+        "word": "her"
+      },
+      {
+        "id": "choice_083",
+        "type": "context_meaning",
+        "question": "___ is my mother.",
+        "options": ["He", "She", "It", "They"],
+        "answer": "B",
+        "word": "she"
+      },
+      {
+        "id": "choice_084",
+        "type": "context_meaning",
+        "question": "___ is my father.",
+        "options": ["She", "He", "It", "They"],
+        "answer": "B",
+        "word": "he"
+      },
+      {
+        "id": "choice_085",
+        "type": "context_meaning",
+        "question": "___ is my book.",
+        "options": ["She", "He", "It", "They"],
+        "answer": "C",
+        "word": "it"
+      },
+      {
+        "id": "choice_086",
+        "type": "context_meaning",
+        "question": "The cats are ___ the table.",
+        "options": ["under", "on", "in", "at"],
+        "answer": "A",
+        "word": "under"
+      },
+      {
+        "id": "choice_087",
+        "type": "context_meaning",
+        "question": "The book is ___ the table.",
+        "options": ["under", "on", "in", "at"],
+        "answer": "B",
+        "word": "on"
+      },
+      {
+        "id": "choice_088",
+        "type": "context_meaning",
+        "question": "The cat is ___ the box.",
+        "options": ["under", "on", "in", "at"],
+        "answer": "C",
+        "word": "in"
+      },
+      {
+        "id": "choice_089",
+        "type": "context_meaning",
+        "question": "I ___ an apple.",
+        "options": ["have", "has", "is", "are"],
+        "answer": "A",
+        "word": "have"
+      },
+      {
+        "id": "choice_090",
+        "type": "context_meaning",
+        "question": "She ___ an apple.",
+        "options": ["have", "has", "is", "are"],
+        "answer": "B",
+        "word": "has"
+      },
+      {
+        "id": "choice_091",
+        "type": "context_meaning",
+        "question": "I ___ a boy.",
+        "options": ["am", "is", "are", "have"],
+        "answer": "A",
+        "word": "am"
+      },
+      {
+        "id": "choice_092",
+        "type": "context_meaning",
+        "question": "She ___ a girl.",
+        "options": ["am", "is", "are", "have"],
+        "answer": "B",
+        "word": "is"
+      },
+      {
+        "id": "choice_093",
+        "type": "context_meaning",
+        "question": "We ___ friends.",
+        "options": ["am", "is", "are", "have"],
+        "answer": "C",
+        "word": "are"
+      },
+      {
+        "id": "choice_094",
+        "type": "context_meaning",
+        "question": "Can you ___ it?",
+        "options": ["see", "has", "is", "are"],
+        "answer": "A",
+        "word": "see"
+      },
+      {
+        "id": "choice_095",
+        "type": "context_meaning",
+        "question": "Can you ___ a bike?",
+        "options": ["ride", "see", "has", "is"],
+        "answer": "A",
+        "word": "ride"
+      },
+      {
+        "id": "choice_096",
+        "type": "context_meaning",
+        "question": "I ___ to school every day.",
+        "options": ["go", "see", "has", "is"],
+        "answer": "A",
+        "word": "go"
+      },
+      {
+        "id": "choice_097",
+        "type": "context_meaning",
+        "question": "Let's ___ together.",
+        "options": ["play", "see", "has", "is"],
+        "answer": "A",
+        "word": "play"
+      },
+      {
+        "id": "choice_098",
+        "type": "context_meaning",
+        "question": "Thank ___ very much.",
+        "options": ["you", "her", "him", "them"],
+        "answer": "A",
+        "word": "you"
+      },
+      {
+        "id": "choice_099",
+        "type": "context_meaning",
+        "question": "___ is your father? He is tall.",
+        "options": ["Who", "What", "Where", "How"],
+        "answer": "A",
+        "word": "who"
+      },
+      {
+        "id": "choice_100",
+        "type": "context_meaning",
+        "question": "___ is the school? It is near here.",
+        "options": ["Who", "What", "Where", "How"],
+        "answer": "C",
+        "word": "where"
+      }
+    ]
+  }
+}

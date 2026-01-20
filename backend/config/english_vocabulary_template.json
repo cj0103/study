@@ -1,0 +1,57 @@
+# 英语单词数据模板
+# 请将你的单词表内容按以下格式填入
+
+{
+  "三年级上": {
+    "M1U1": [
+      {
+        "word": "hello",
+        "phonetic": "/həˈləʊ/",
+        "meaning": "你好",
+        "example": "Hello, I'm Amy.",
+        "unit": "Module 1 Unit 1"
+      },
+      {
+        "word": "hi",
+        "phonetic": "/haɪ/",
+        "meaning": "你好（口语）",
+        "example": "Hi, I'm Sam.",
+        "unit": "Module 1 Unit 1"
+      },
+      {
+        "word": "goodbye",
+        "phonetic": "/ˌɡʊdˈbaɪ/",
+        "meaning": "再见",
+        "example": "Goodbye, Miss Li.",
+        "unit": "Module 1 Unit 1"
+      },
+      {
+        "word": "bye",
+        "phonetic": "/baɪ/",
+        "meaning": "再见（口语）",
+        "example": "Bye, Amy!",
+        "unit": "Module 1 Unit 1"
+      }
+    ],
+    "M1U2": [
+      {
+        "word": "good morning",
+        "phonetic": "/ˌɡʊd ˈmɔːnɪŋ/",
+        "meaning": "早上好",
+        "example": "Good morning, class!",
+        "unit": "Module 1 Unit 2"
+      },
+      {
+        "word": "good afternoon",
+        "phonetic": "/ˌɡʊd ˌɑːftəˈnuːn/",
+        "meaning": "下午好",
+        "example": "Good afternoon, Mr Green.",
+        "unit": "Module 1 Unit 2"
+      }
+    ],
+    "M2U1": [],
+    "M2U2": [],
+    "M3U1": [],
+    "M3U2": []
+  }
+}

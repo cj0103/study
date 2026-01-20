@@ -1,0 +1,94 @@
+{
+  "problem_types": [
+    {
+      "id": "vocabulary",
+      "name": "单词听写",
+      "description": "根据单元单词进行听写练习",
+      "tip": "选择指定单元，播放单词发音后输入拼写",
+      "grade": "三年级上"
+    },
+    {
+      "id": "listening",
+      "name": "听力理解",
+      "description": "播放英语对话或短文，回答问题",
+      "tip": "可选择播放次数，理解对话内容后选择答案",
+      "grade": "三年级上"
+    },
+    {
+      "id": "translation",
+      "name": "中译英",
+      "description": "根据中文句子翻译成英文",
+      "tip": "使用简单的日常用语，符合三年级学生水平",
+      "grade": "三年级上"
+    },
+    {
+      "id": "choice",
+      "name": "选择题",
+      "description": "选择正确的单词、翻译或读音",
+      "tip": "选项要清晰，避免歧义",
+      "grade": "三年级上"
+    }
+  ],
+  "modules": [
+    {
+      "id": "M1U1",
+      "name": "Module 1 Unit 1",
+      "description": "第一单元"
+    },
+    {
+      "id": "M1U2",
+      "name": "Module 1 Unit 2",
+      "description": "第二单元"
+    },
+    {
+      "id": "M1U3",
+      "name": "Module 1 Unit 3",
+      "description": "第三单元"
+    },
+    {
+      "id": "M2U1",
+      "name": "Module 2 Unit 1",
+      "description": "第四单元"
+    },
+    {
+      "id": "M2U2",
+      "name": "Module 2 Unit 2",
+      "description": "第五单元"
+    },
+    {
+      "id": "M2U3",
+      "name": "Module 2 Unit 3",
+      "description": "第六单元"
+    },
+    {
+      "id": "M3U1",
+      "name": "Module 3 Unit 1",
+      "description": "第七单元"
+    },
+    {
+      "id": "M3U2",
+      "name": "Module 3 Unit 2",
+      "description": "第八单元"
+    },
+    {
+      "id": "M3U3",
+      "name": "Module 3 Unit 3",
+      "description": "第九单元"
+    },
+    {
+      "id": "M4U1",
+      "name": "Module 4 Unit 1",
+      "description": "第十单元"
+    },
+    {
+      "id": "M4U2",
+      "name": "Module 4 Unit 2",
+      "description": "第十一单元"
+    },
+    {
+      "id": "M4U3",
+      "name": "Module 4 Unit 3",
+      "description": "第十二单元"
+    }
+  ]
+}

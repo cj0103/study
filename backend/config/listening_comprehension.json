@@ -1,0 +1,1062 @@
+{
+  "三年级上册": {
+    "听力理解": [
+      {
+        "id": "listening_001",
+        "type": "short_conversation",
+        "title": "问候对话",
+        "audio_text": "A: Good morning, Amy! B: Good morning, Tom! How are you? A: I'm fine, thank you. And you? B: I'm fine too.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "他们在说什么？",
+            "options": ["再见", "早上好", "晚安", "谢谢"],
+            "answer": "B",
+            "type": "理解"
+          },
+          {
+            "question": "Amy的状态是？",
+            "options": ["很难过", "很好", "很累", "很饿"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_002",
+        "type": "short_conversation",
+        "title": "介绍朋友",
+        "audio_text": "A: Hi, I'm Lily. B: Hello, Lily! I'm Mike. A: Nice to meet you, Mike. B: Nice to meet you too.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "女孩叫什么名字？",
+            "options": ["Mike", "Lily", "Amy", "Tom"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "他们说了什么？",
+            "options": ["对不起", "谢谢", "很高兴认识你", "再见"],
+            "answer": "C",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_003",
+        "type": "short_conversation",
+        "title": "询问姓名",
+        "audio_text": "A: What's your name? B: My name is Peter. What's your name? A: My name is Alice. B: Nice to meet you, Alice.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "男孩叫什么？",
+            "options": ["Alice", "Peter", "Tom", "Mike"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "女孩说了什么？",
+            "options": ["I'm fine", "My name is Alice", "Thank you", "Goodbye"],
+            "answer": "B",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_004",
+        "type": "short_conversation",
+        "title": "询问年龄",
+        "audio_text": "A: How old are you? B: I'm eight years old. How old are you? A: I'm eight too! B: We are the same age!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B几岁了？",
+            "options": ["七岁", "八岁", "九岁", "十岁"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "他们年龄一样吗？",
+            "options": ["不一样", "一样", "不知道", "B更大"],
+            "answer": "B",
+            "type": "推断"
+          }
+        ]
+      },
+      {
+        "id": "listening_005",
+        "type": "short_conversation",
+        "title": "家人介绍",
+        "audio_text": "A: This is my mother. B: Hello, Mrs. Wang! A: Hello! This is my father. B: Nice to meet you, Mr. Wang!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A介绍了谁？",
+            "options": ["老师", "妈妈", "姐姐", "朋友"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "他们说了什么？",
+            "options": ["再见", "对不起", "很高兴见到你", "谢谢"],
+            "answer": "C",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_006",
+        "type": "short_conversation",
+        "title": "询问颜色",
+        "audio_text": "A: What colour is the apple? B: It's red. A: What colour is the banana? B: It's yellow. A: I like red and yellow!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "苹果是什么颜色？",
+            "options": ["红色", "黄色", "绿色", "蓝色"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "香蕉是什么颜色？",
+            "options": ["红色", "黄色", "绿色", "蓝色"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_007",
+        "type": "short_conversation",
+        "title": "学校话题",
+        "audio_text": "A: What time do you go to school? B: I go to school at seven thirty. A: That's early! B: Yes, but I like school.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "B几点上学？",
+            "options": ["六点半", "七点半", "八点半", "九点半"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "A觉得几点上学怎么样？",
+            "options": ["很晚", "很正常", "很早", "不清楚"],
+            "answer": "C",
+            "type": "推断"
+          }
+        ]
+      },
+      {
+        "id": "listening_008",
+        "type": "short_conversation",
+        "title": "购物对话",
+        "audio_text": "A: Can I help you? B: Yes, I want an apple. A: Here you are. B: How much is it? A: It's two yuan.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B想买什么？",
+            "options": ["香蕉", "苹果", "橙子", "梨"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "苹果多少钱？",
+            "options": ["一元", "两元", "三元", "四元"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_009",
+        "type": "short_conversation",
+        "title": "问路对话",
+        "audio_text": "A: Excuse me, where is the library? B: It's next to the playground. A: Thank you! B: You're welcome.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A想去哪里？",
+            "options": ["图书馆", "教室", "操场", "餐厅"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "图书馆在哪里？",
+            "options": ["操场旁边", "教室里面", "图书馆对面", "餐厅右边"],
+            "answer": "A",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_010",
+        "type": "short_conversation",
+        "title": "生日祝福",
+        "audio_text": "A: Happy birthday to you! B: Thank you! A: How old are you now? B: I'm nine years old today!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "今天是谁的生日？",
+            "options": ["A", "B", "老师", "妈妈"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B今天几岁？",
+            "options": ["七岁", "八岁", "九岁", "十岁"],
+            "answer": "C",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_011",
+        "type": "short_conversation",
+        "title": "天气话题",
+        "audio_text": "A: What's the weather like today? B: It's sunny and warm. A: Great! Let's go to the park. B: Good idea!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "今天天气怎么样？",
+            "options": ["下雨", "下雪", "晴天且温暖", "阴天"],
+            "answer": "C",
+            "type": "细节"
+          },
+          {
+            "question": "他们想去哪里？",
+            "options": ["学校", "公园", "商场", "图书馆"],
+            "answer": "B",
+            "type": "推断"
+          }
+        ]
+      },
+      {
+        "id": "listening_012",
+        "type": "short_conversation",
+        "title": "身体部位",
+        "audio_text": "A: I have a headache. B: Oh, sorry to hear that. You should see the doctor. A: Thank you, I will.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A怎么了？",
+            "options": ["肚子疼", "头疼", "牙疼", "腿疼"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B建议A做什么？",
+            "options": ["回家", "看医生", "休息", "吃药"],
+            "answer": "B",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_013",
+        "type": "short_conversation",
+        "title": "食物偏好",
+        "audio_text": "A: Do you like apples? B: Yes, I like them very much. A: What about bananas? B: I don't like bananas. I like oranges.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B喜欢什么？",
+            "options": ["香蕉", "苹果", "梨", "葡萄"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B不喜欢什么？",
+            "options": ["苹果", "香蕉", "橙子", "葡萄"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_014",
+        "type": "short_conversation",
+        "title": "时间询问",
+        "audio_text": "A: What time is it now? B: It's eight o'clock. A: Oh, I must go to school. B: Don't be late!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "现在几点了？",
+            "options": ["七点", "八点", "九点", "六点"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "A为什么必须走了？",
+            "options": ["要迟到了", "肚子饿了", "想去玩", "不舒服"],
+            "answer": "A",
+            "type": "推断"
+          }
+        ]
+      },
+      {
+        "id": "listening_015",
+        "type": "short_conversation",
+        "title": "教室物品",
+        "audio_text": "A: What's in your schoolbag? B: There are two books, one pencil box and an apple. A: Is there a ruler? B: No, there isn't.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "B的书包里有什么？",
+            "options": ["只有书", "有书、铅笔盒和苹果", "只有铅笔盒", "有尺子"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "有尺子吗？",
+            "options": ["有", "没有", "不知道", "可能有一点"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_016",
+        "type": "short_conversation",
+        "title": "动物话题",
+        "audio_text": "A: What's your favourite animal? B: My favourite animal is the panda. A: Why? B: Because it's cute and black and white.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B最喜欢的动物是什么？",
+            "options": ["狗", "猫", "熊猫", "兔子"],
+            "answer": "C",
+            "type": "细节"
+          },
+          {
+            "question": "B为什么喜欢熊猫？",
+            "options": ["很大", "可爱", "黑白相间", "B和C都对"],
+            "answer": "D",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_017",
+        "type": "short_conversation",
+        "title": "课程询问",
+        "audio_text": "A: What class do you have this morning? B: We have Chinese, Math and English. A: What's your favourite subject? B: English!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "今天上午B有什么课？",
+            "options": ["只有英语", "语文和数学", "语文、数学和英语", "数学和英语"],
+            "answer": "C",
+            "type": "细节"
+          },
+          {
+            "question": "B最喜欢什么科目？",
+            "options": ["语文", "数学", "英语", "体育"],
+            "answer": "C",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_018",
+        "type": "short_conversation",
+        "title": "周末计划",
+        "audio_text": "A: What are you going to do this weekend? B: I'm going to the zoo. A: That sounds great! B: Yes, I want to see the elephants.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "B周末要去哪里？",
+            "options": ["公园", "动物园", "图书馆", "商场"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B想看什么？",
+            "options": ["老虎", "大象", "熊猫", "长颈鹿"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_019",
+        "type": "short_conversation",
+        "title": "教师节祝福",
+        "audio_text": "A: Happy Teachers' Day, Miss Li! B: Thank you, children! A: We love you! B: I love you too. You're good students.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "今天是什么日子？",
+            "options": ["儿童节", "教师节", "国庆节", "春节"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "老师对学生们说什么？",
+            "options": ["谢谢", "再见", "对不起", "晚安"],
+            "answer": "A",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_020",
+        "type": "short_conversation",
+        "title": "运动话题",
+        "audio_text": "A: Can you play basketball? B: Yes, I can. A: Can you play football? B: No, I can't. But I can play table tennis.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B会打篮球吗？",
+            "options": ["不会", "会", "不清楚", "只会一点"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B不会什么运动？",
+            "options": ["篮球", "乒乓球", "足球", "羽毛球"],
+            "answer": "C",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_021",
+        "type": "short_conversation",
+        "title": "交通工具",
+        "audio_text": "A: How do you go to school? B: I go to school by bus. A: How about you? A: I go to school by bike.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B怎么上学？",
+            "options": ["骑车", "坐公交", "走路", "开车"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "A怎么上学？",
+            "options": ["骑车", "坐公交", "走路", "开车"],
+            "answer": "A",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_022",
+        "type": "short_conversation",
+        "title": "食物对话",
+        "audio_text": "A: I'm hungry. B: Would you like a sandwich? A: Yes, please. B: Here you are. A: Thank you!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A怎么了？",
+            "options": ["很累", "很渴", "很饿", "很困"],
+            "answer": "C",
+            "type": "细节"
+          },
+          {
+            "question": "B给了A什么？",
+            "options": ["面包", "三明治", "蛋糕", "苹果"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_023",
+        "type": "short_conversation",
+        "title": "教室对话",
+        "audio_text": "A: Where is my pencil? B: It's on your desk. A: Oh, I see it now. B: You should be more careful.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "铅笔在哪里？",
+            "options": ["书包里", "桌子上", "椅子上", "地上"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B建议A做什么？",
+            "options": ["更认真", "更小心", "更努力", "更快"],
+            "answer": "B",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_024",
+        "type": "short_conversation",
+        "title": "季节话题",
+        "audio_text": "A: Which season do you like best? B: I like summer. A: Why? B: Because I can swim in summer.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B最喜欢什么季节？",
+            "options": ["春天", "夏天", "秋天", "冬天"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B为什么喜欢夏天？",
+            "options": ["可以游泳", "可以滑雪", "可以堆雪人", "可以放风筝"],
+            "answer": "A",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_025",
+        "type": "short_conversation",
+        "title": "朋友来访",
+        "audio_text": "A: Hi, may I come in? B: Sure, come in please. A: Thank you. B: Make yourself at home.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A想做什么？",
+            "options": ["回家", "进来", "离开", "坐下"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B说了什么？",
+            "options": ["请进", "请回", "请等", "请坐"],
+            "answer": "A",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_026",
+        "type": "short_conversation",
+        "title": "电话号码",
+        "audio_text": "A: What's your phone number? B: My phone number is one two three four five six seven eight. A: Let me write it down.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "B的电话号码是多少？",
+            "options": ["12345678", "1234678", "1234567", "12345678"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "A想做什么？",
+            "options": ["打电话", "记下来", "发短信", "删掉"],
+            "answer": "B",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_027",
+        "type": "short_conversation",
+        "title": "学校活动",
+        "audio_text": "A: What are you doing? B: I'm drawing a picture. A: What are you drawing? B: I'm drawing a flower.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B在做什么？",
+            "options": ["写字", "画画", "读书", "唱歌"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B在画什么？",
+            "options": ["树", "花", "鸟", "鱼"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_028",
+        "type": "short_conversation",
+        "title": "宠物话题",
+        "audio_text": "A: Do you have a pet? B: Yes, I have a cat. A: What's its name? B: Its name is Mimi. It's very cute.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B有什么宠物？",
+            "options": ["狗", "猫", "兔子", "鸟"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "猫叫什么名字？",
+            "options": ["Tom", "Mimi", "Kitty", "Peter"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_029",
+        "type": "short_conversation",
+        "title": "餐桌对话",
+        "audio_text": "A: Would you like some rice? B: Yes, please. A: Would you like some vegetables? B: No, thank you. I don't like vegetables.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B要米饭吗？",
+            "options": ["不要", "要", "不知道", "可能要点"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B要蔬菜吗？",
+            "options": ["要", "不要", "不知道", "要一点"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_030",
+        "type": "short_conversation",
+        "title": "校园问路",
+        "audio_text": "A: Excuse me, where is the classroom? B: It's on the second floor. A: Thank you. B: You're welcome.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "教室在哪里？",
+            "options": ["一楼", "二楼", "三楼", "四楼"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "A在找什么？",
+            "options": ["图书馆", "教室", "操场", "餐厅"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_031",
+        "type": "short_conversation",
+        "title": "图书馆规则",
+        "audio_text": "A: Be quiet in the library. B: Sorry, I will be quiet. A: Thank you. Reading books needs a quiet environment.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A让B做什么？",
+            "options": ["安静", "离开", "坐下", "说话"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "为什么需要安静？",
+            "options": ["因为要睡觉", "因为要吃饭", "因为要读书", "因为要唱歌"],
+            "answer": "C",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_032",
+        "type": "short_conversation",
+        "title": "体育课",
+        "audio_text": "A: Let's have PE class. B: Great! A: First, let's warm up. B: OK, I like PE class.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "他们上什么课？",
+            "options": ["数学课", "语文课", "体育课", "英语课"],
+            "answer": "C",
+            "type": "细节"
+          },
+          {
+            "question": "首先做什么？",
+            "options": ["跑步", "热身", "打球", "跳远"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_033",
+        "type": "short_conversation",
+        "title": "文具店",
+        "audio_text": "A: Can I help you? B: I want a new notebook. A: What colour do you want? B: I want a pink one.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B想买什么？",
+            "options": ["书", "笔记本", "铅笔", "橡皮"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B要什么颜色的？",
+            "options": ["蓝色", "粉色", "绿色", "黄色"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_034",
+        "type": "short_conversation",
+        "title": "自我介绍",
+        "audio_text": "A: Hello everyone! My name is Wang Ming. I'm eight years old. I'm from Beijing. I like drawing.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "他叫什么名字？",
+            "options": ["王明", "李华", "张强", "陈东"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "他几岁？",
+            "options": ["七岁", "八岁", "九岁", "十岁"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "他喜欢什么？",
+            "options": ["唱歌", "画画", "读书", "运动"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_035",
+        "type": "short_conversation",
+        "title": "电影邀请",
+        "audio_text": "A: Would you like to go to the cinema with me? B: Yes, I'd love to. A: What time? B: How about three o'clock?",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "A邀请B做什么？",
+            "options": ["去公园", "去看电影", "去购物", "去吃饭"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "他们约几点？",
+            "options": ["两点", "三点", "四点", "五点"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_036",
+        "type": "short_conversation",
+        "title": "看病对话",
+        "audio_text": "A: What's the matter? B: I have a fever. A: How long have you been like this? B: Since yesterday.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "B怎么了？",
+            "options": ["头疼", "发烧", "肚子疼", "咳嗽"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "多久了？",
+            "options": ["今天", "昨天开始", "上周", "不知道"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_037",
+        "type": "short_conversation",
+        "title": "宠物狗",
+        "audio_text": "A: I have a new pet. B: What is it? A: It's a dog. B: What's its name? A: It's Wangcai.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A的宠物是什么？",
+            "options": ["猫", "狗", "鸟", "鱼"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "狗叫什么名字？",
+            "options": ["旺财", "汤姆", "米奇", "皮皮"],
+            "answer": "A",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_038",
+        "type": "short_conversation",
+        "title": "礼物对话",
+        "audio_text": "A: This is a gift for you. B: For me? Thank you! A: Open it and see. B: Wow, it's a toy car! I like it!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A给B什么？",
+            "options": ["书", "玩具车", "衣服", "食物"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B喜欢这个礼物吗？",
+            "options": ["不喜欢", "非常喜欢", "一般", "不知道"],
+            "answer": "B",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_039",
+        "type": "short_conversation",
+        "title": "找东西",
+        "audio_text": "A: I can't find my schoolbag. B: Is it under the bed? A: Let me check. Oh, yes! It's there. B: You should keep things in order.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A找不到什么？",
+            "options": ["铅笔", "书包", "书本", "尺子"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "书包在哪里？",
+            "options": ["桌子上", "椅子上", "床底下", "书包里"],
+            "answer": "C",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_040",
+        "type": "short_conversation",
+        "title": "足球比赛",
+        "audio_text": "A: Let's play football. B: Good idea! A: You kick the ball. B: OK, and you catch it.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "他们想做什么？",
+            "options": ["打篮球", "踢足球", "打乒乓球", "游泳"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B要做什么？",
+            "options": ["接球", "踢球", "守门", "裁判"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_041",
+        "type": "short_conversation",
+        "title": "早餐对话",
+        "audio_text": "A: What do you have for breakfast? B: I have milk and bread. A: I have porridge and eggs. B: That sounds healthy!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B早餐吃什么？",
+            "options": ["粥和鸡蛋", "牛奶和面包", "面条", "水果"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "A早餐吃什么？",
+            "options": ["粥和鸡蛋", "牛奶和面包", "面条", "水果"],
+            "answer": "A",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_042",
+        "type": "short_conversation",
+        "title": "家庭成员",
+        "audio_text": "A: How many people are there in your family? B: There are four. My father, my mother, my sister and me. A: I have three. My parents and me.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "B家有几口人？",
+            "options": ["三口", "四口", "五口", "六口"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "A家有几口人？",
+            "options": ["三口", "四口", "五口", "六口"],
+            "answer": "A",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_043",
+        "type": "short_conversation",
+        "title": "音乐会",
+        "audio_text": "A: There's a concert this evening. B: Really? A: Yes, at seven o'clock. B: Let's go together!",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "今晚有什么？",
+            "options": ["电影", "音乐会", "足球赛", "展览"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "几点开始？",
+            "options": ["六点", "七点", "八点", "九点"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_044",
+        "type": "short_conversation",
+        "title": "迷路求助",
+        "audio_text": "A: I'm lost. Can you help me? B: Of course. What's your name? A: My name is Li Lei. B: I'll call your parents.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "A怎么了？",
+            "options": ["迷路了", "受伤了", "生病了", "忘带钱了"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "B要做什么？",
+            "options": ["送他回家", "给他父母打电话", "带他去学校", "陪他等"],
+            "answer": "B",
+            "type": "理解"
+          }
+        ]
+      },
+      {
+        "id": "listening_045",
+        "type": "short_conversation",
+        "title": "借书",
+        "audio_text": "A: Can I borrow this book? B: Yes, but you must return it in two weeks. A: No problem. I'll return it on time.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "A想借什么？",
+            "options": ["书", "铅笔", "尺子", "橡皮"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "必须多久还？",
+            "options": ["一周", "两周", "三周", "一个月"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_046",
+        "type": "short_conversation",
+        "title": "新衣服",
+        "audio_text": "A: I have a new dress. B: Really? Let me see. Oh, it's beautiful! A: Thank you! My mother bought it for me.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A有什么？",
+            "options": ["新书", "新裙子", "新鞋", "新书包"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "裙子是谁买的？",
+            "options": ["爸爸", "妈妈", "奶奶", "老师"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_047",
+        "type": "short_conversation",
+        "title": "动物园",
+        "audio_text": "A: Let's go to the zoo this weekend. B: Good idea! A: I want to see the pandas. B: I want to see the tigers.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "他们什么时候去动物园？",
+            "options": ["今天", "明天", "这周末", "下周"],
+            "answer": "C",
+            "type": "细节"
+          },
+          {
+            "question": "A想看什么？",
+            "options": ["老虎", "熊猫", "大象", "长颈鹿"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_048",
+        "type": "short_conversation",
+        "title": "打扫教室",
+        "audio_text": "A: Let's clean the classroom. B: OK! A: You sweep the floor. B: And you wipe the blackboard.",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "他们要做什么？",
+            "options": ["打扫教室", "上课", "考试", "开会"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "B做什么？",
+            "options": ["擦黑板", "扫地", "擦桌子", "倒垃圾"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_049",
+        "type": "short_conversation",
+        "title": "梦想",
+        "audio_text": "A: What do you want to be in the future? B: I want to be a doctor. A: That's great! I want to be a teacher.",
+        "difficulty": "medium",
+        "questions": [
+          {
+            "question": "B长大后想做什么？",
+            "options": ["医生", "老师", "工程师", "警察"],
+            "answer": "A",
+            "type": "细节"
+          },
+          {
+            "question": "A长大后想做什么？",
+            "options": ["医生", "老师", "工程师", "警察"],
+            "answer": "B",
+            "type": "细节"
+          }
+        ]
+      },
+      {
+        "id": "listening_050",
+        "type": "short_conversation",
+        "title": "道别",
+        "audio_text": "A: It's time to go home. B: Yes, it's late. A: Thank you for having me. B: You're welcome. See you tomorrow!",
+        "difficulty": "easy",
+        "questions": [
+          {
+            "question": "A为什么说该回家了？",
+            "options": ["下雨了", "很晚了", "累了", "不舒服"],
+            "answer": "B",
+            "type": "细节"
+          },
+          {
+            "question": "B说什么时候见？",
+            "options": ["下周", "下周", "明天", "后天"],
+            "answer": "C",
+            "type": "理解"
+          }
+        ]
+      }
+    ]
+  }
+}

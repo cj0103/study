@@ -1,0 +1,1180 @@
+{
+  "三年级上": [
+    {
+      "word": "a",
+      "phonetic": "/ə/",
+      "meaning": "一，一个",
+      "example": "This is a book.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "after",
+      "phonetic": "/ˈɑːftə(r)/",
+      "meaning": "（时间）在......之后",
+      "example": "After school, I play football.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "afternoon",
+      "phonetic": "/ˌɑːftəˈnuːn/",
+      "meaning": "下午",
+      "example": "Good afternoon, Miss Li.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "an",
+      "phonetic": "/æn/",
+      "meaning": "一，一个",
+      "example": "This is an apple.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "and",
+      "phonetic": "/ænd/",
+      "meaning": "和，与",
+      "example": "I like cats and dogs.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "animal",
+      "phonetic": "/ˈænɪml/",
+      "meaning": "动物",
+      "example": "There are many animals on the farm.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "ant",
+      "phonetic": "/ænt/",
+      "meaning": "蚂蚁",
+      "example": "Look at the ant. It's small.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "at",
+      "phonetic": "/æt/",
+      "meaning": "在（某处）",
+      "example": "I am at school.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "apple",
+      "phonetic": "/ˈæpl/",
+      "meaning": "苹果",
+      "example": "May I have an apple, please?",
+      "unit": "M3U2"
+    },
+    {
+      "word": "baby",
+      "phonetic": "/ˈbeɪbi/",
+      "meaning": "婴儿",
+      "example": "The baby is cute.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "ball",
+      "phonetic": "/bɔːl/",
+      "meaning": "球",
+      "example": "I have a football.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "balloon",
+      "phonetic": "/bəˈluːn/",
+      "meaning": "气球",
+      "example": "The balloon is red.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "banana",
+      "phonetic": "/bəˈnɑːnə/",
+      "meaning": "香蕉",
+      "example": "Do you like bananas?",
+      "unit": "M3U2"
+    },
+    {
+      "word": "beautiful",
+      "phonetic": "/ˈbjuːtɪfl/",
+      "meaning": "漂亮的",
+      "example": "The flower is beautiful.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "bee",
+      "phonetic": "/biː/",
+      "meaning": "蜜蜂",
+      "example": "The bee can fly.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "big",
+      "phonetic": "/bɪɡ/",
+      "meaning": "大的",
+      "example": "This is a big dog.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "bicycle",
+      "phonetic": "/ˈbaɪsɪkl/",
+      "meaning": "自行车",
+      "example": "I can ride a bicycle.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "bird",
+      "phonetic": "/bɜːd/",
+      "meaning": "鸟",
+      "example": "The bird is in the tree.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "birthday",
+      "phonetic": "/ˈbɜːθdeɪ/",
+      "meaning": "生日",
+      "example": "Happy Birthday to you!",
+      "unit": "M1U3"
+    },
+    {
+      "word": "black",
+      "phonetic": "/blæk/",
+      "meaning": "黑色的",
+      "example": "My cat is black.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "blackboard",
+      "phonetic": "/ˈblækbɔːd/",
+      "meaning": "黑板",
+      "example": "Clean the blackboard, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "blow",
+      "phonetic": "/bləʊ/",
+      "meaning": "吹",
+      "example": "Blow the candles.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "blue",
+      "phonetic": "/bluː/",
+      "meaning": "蓝色的",
+      "example": "The sky is blue.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "boat",
+      "phonetic": "/bəʊt/",
+      "meaning": "小船",
+      "example": "Look at the boat on the river.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "meaning": "书",
+      "example": "Open your book, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "box",
+      "phonetic": "/bɒks/",
+      "meaning": "盒子",
+      "example": "This box is big.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "boy",
+      "phonetic": "/bɔɪ/",
+      "meaning": "男孩",
+      "example": "He is a tall boy.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "branch",
+      "phonetic": "/brɑːntʃ/",
+      "meaning": "树枝",
+      "example": "The bird is on the branch.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "brother",
+      "phonetic": "/ˈbrʌðə(r)/",
+      "meaning": "哥，弟",
+      "example": "This is my brother.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "brown",
+      "phonetic": "/braʊn/",
+      "meaning": "棕色的",
+      "example": "The bear is brown.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "bud",
+      "phonetic": "/bʌd/",
+      "meaning": "芽",
+      "example": "The plant has buds.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "but",
+      "phonetic": "/bʌt/",
+      "meaning": "但是",
+      "example": "I like cats but I don't like dogs.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "butterfly",
+      "phonetic": "/ˈbʌtəflaɪ/",
+      "meaning": "蝴蝶",
+      "example": "The butterfly is beautiful.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "buy",
+      "phonetic": "/baɪ/",
+      "meaning": "买",
+      "example": "My mum buys apples for me.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "can",
+      "phonetic": "/kæn/",
+      "meaning": "能，能够",
+      "example": "I can swim.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "cake",
+      "phonetic": "/keɪk/",
+      "meaning": "蛋糕",
+      "example": "I like birthday cake.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "card",
+      "phonetic": "/kɑːd/",
+      "meaning": "卡片",
+      "example": "Make a name card.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "meaning": "猫",
+      "example": "This is a black cat.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "chick",
+      "phonetic": "/tʃɪk/",
+      "meaning": "小鸡",
+      "example": "There are five chicks.",
+      "unit": "M4U2"
+    },
+    {
+      "word": "classroom",
+      "phonetic": "/ˈklɑːsruːm/",
+      "meaning": "教室",
+      "example": "This is our classroom.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "meaning": "把......擦干净，打扫",
+      "example": "Clean the desk, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "close",
+      "phonetic": "/kləʊz/",
+      "meaning": "关上",
+      "example": "Close the door, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "colour",
+      "phonetic": "/ˈkʌlə(r)/",
+      "meaning": "给......涂色；颜色",
+      "example": "Colour the picture red. / What colour is it?",
+      "unit": "M1U1/M3U3"
+    },
+    {
+      "word": "come in",
+      "phonetic": "/kʌm ɪn/",
+      "meaning": "进来",
+      "example": "Please come in.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "cool",
+      "phonetic": "/kuːl/",
+      "meaning": "凉爽的",
+      "example": "It's cool today.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "count",
+      "phonetic": "/kaʊnt/",
+      "meaning": "数",
+      "example": "Count the books.",
+      "unit": "M4U2"
+    },
+    {
+      "word": "cut",
+      "phonetic": "/kʌt/",
+      "meaning": "剪，切",
+      "example": "Cut the paper.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "dad",
+      "phonetic": "/dæd/",
+      "meaning": "爸爸",
+      "example": "Hi, Dad.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "dance",
+      "phonetic": "/dɑːns/",
+      "meaning": "跳舞",
+      "example": "She can dance.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "day",
+      "phonetic": "/deɪ/",
+      "meaning": "一天，一日",
+      "example": "It's a sunny day.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "dog",
+      "phonetic": "/dɒɡ/",
+      "meaning": "狗",
+      "example": "I have a dog.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "door",
+      "phonetic": "/dɔː(r)/",
+      "meaning": "门",
+      "example": "Open the door.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "draw",
+      "phonetic": "/drɔː/",
+      "meaning": "画",
+      "example": "I can draw a cat.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "dream",
+      "phonetic": "/driːm/",
+      "meaning": "梦",
+      "example": "I have a good dream.",
+      "unit": "M4U2"
+    },
+    {
+      "word": "duck",
+      "phonetic": "/dʌk/",
+      "meaning": "鸭子",
+      "example": "There are three ducks.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "look",
+      "phonetic": "/lʊk/",
+      "meaning": "看",
+      "example": "Look at me.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "look at",
+      "phonetic": "/lʊk æt/",
+      "meaning": "看......",
+      "example": "Look at the blackboard.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "many",
+      "phonetic": "/ˈmeni/",
+      "meaning": "许多的",
+      "example": "There are many books.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "may",
+      "phonetic": "/meɪ/",
+      "meaning": "可以",
+      "example": "May I have a pen?",
+      "unit": "M3U2"
+    },
+    {
+      "word": "me",
+      "phonetic": "/miː/",
+      "meaning": "我",
+      "example": "This is me.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "Miss",
+      "phonetic": "/mɪs/",
+      "meaning": "小姐",
+      "example": "Good morning, Miss Fang.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "morning",
+      "phonetic": "/ˈmɔːnɪŋ/",
+      "meaning": "早上，上午",
+      "example": "Good morning.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "mother",
+      "phonetic": "/ˈmʌðə(r)/",
+      "meaning": "母亲",
+      "example": "This is my mother.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "mouse",
+      "phonetic": "/maʊs/",
+      "meaning": "老鼠",
+      "example": "The mouse is small.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "mouth",
+      "phonetic": "/maʊθ/",
+      "meaning": "嘴，口",
+      "example": "Open your mouth.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "Mr",
+      "phonetic": "/ˈmɪstə(r)/",
+      "meaning": "先生",
+      "example": "Hello, Mr Zhang.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "Mrs",
+      "phonetic": "/ˈmɪsɪz/",
+      "meaning": "太太",
+      "example": "Good afternoon, Mrs Wang.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "mum",
+      "phonetic": "/mʌm/",
+      "meaning": "妈妈",
+      "example": "Hi, Mum.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "my",
+      "phonetic": "/maɪ/",
+      "meaning": "我的",
+      "example": "This is my book.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "name",
+      "phonetic": "/neɪm/",
+      "meaning": "名字",
+      "example": "What's your name?",
+      "unit": "M1U2"
+    },
+    {
+      "word": "new",
+      "phonetic": "/njuː/",
+      "meaning": "新的",
+      "example": "I'm new here.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "nice",
+      "phonetic": "/naɪs/",
+      "meaning": "好看的，美好的",
+      "example": "This flower is nice.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "night",
+      "phonetic": "/naɪt/",
+      "meaning": "夜晚",
+      "example": "Good night.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "nine",
+      "phonetic": "/naɪn/",
+      "meaning": "九",
+      "example": "I'm nine years old.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "no",
+      "phonetic": "/nəʊ/",
+      "meaning": "不是",
+      "example": "No, I'm not.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "nose",
+      "phonetic": "/nəʊz/",
+      "meaning": "鼻子",
+      "example": "This is my nose.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "now",
+      "phonetic": "/naʊ/",
+      "meaning": "现在",
+      "example": "I'm busy now.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "only",
+      "phonetic": "/ˈəʊnli/",
+      "meaning": "只，仅仅",
+      "example": "I'm only five.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "meaning": "一",
+      "example": "I have one book.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "open",
+      "phonetic": "/ˈəʊpən/",
+      "meaning": "打开",
+      "example": "Open your book.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "orange",
+      "phonetic": "/ˈɒrɪndʒ/",
+      "meaning": "橙子；橘红色的，橙黄色的",
+      "example": "I like oranges. / The pen is orange.",
+      "unit": "M3U2/M3U3"
+    },
+    {
+      "word": "our",
+      "phonetic": "/ˈaʊə(r)/",
+      "meaning": "我们的",
+      "example": "This is our school.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "park",
+      "phonetic": "/pɑːk/",
+      "meaning": "公园",
+      "example": "We are in the park.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "party",
+      "phonetic": "/ˈpɑːti/",
+      "meaning": "聚会",
+      "example": "It's a birthday party.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "peach",
+      "phonetic": "/piːtʃ/",
+      "meaning": "桃子",
+      "example": "May I have a peach?",
+      "unit": "M3U2"
+    },
+    {
+      "word": "pen",
+      "phonetic": "/pen/",
+      "meaning": "钢笔",
+      "example": "I have a red pen.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "photo",
+      "phonetic": "/ˈfəʊtəʊ/",
+      "meaning": "照片",
+      "example": "This is a photo of my family.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "picture",
+      "phonetic": "/ˈpɪktʃə(r)/",
+      "meaning": "照片，图画",
+      "example": "Look at this picture.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "pig",
+      "phonetic": "/pɪɡ/",
+      "meaning": "猪",
+      "example": "The pig is fat.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "pink",
+      "phonetic": "/pɪŋk/",
+      "meaning": "粉红色的",
+      "example": "The flower is pink.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "plant",
+      "phonetic": "/plɑːnt/",
+      "meaning": "植物",
+      "example": "This is a green plant.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "play basketball",
+      "phonetic": "/pleɪ ˈbɑːskɪtbɔːl/",
+      "meaning": "打篮球",
+      "example": "We can play basketball.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "play football",
+      "phonetic": "/pleɪ ˈfʊtbɔːl/",
+      "meaning": "踢足球",
+      "example": "He can play football.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "playground",
+      "phonetic": "/ˈpleɪɡraʊnd/",
+      "meaning": "操场",
+      "example": "We play on the playground.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "please",
+      "phonetic": "/pliːz/",
+      "meaning": "（表客气、礼貌）请",
+      "example": "Sit down, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "pupil",
+      "phonetic": "/ˈpjuːpl/",
+      "meaning": "小学生",
+      "example": "I'm a pupil.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "purple",
+      "phonetic": "/ˈpɜːpl/",
+      "meaning": "紫色的",
+      "example": "The butterfly is purple.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "put",
+      "phonetic": "/pʊt/",
+      "meaning": "放",
+      "example": "Put the book on the desk.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "put on",
+      "phonetic": "/pʊt ɒn/",
+      "meaning": "穿上",
+      "example": "Put on your shoes.",
+      "unit": "M4U2"
+    },
+    {
+      "word": "rabbit",
+      "phonetic": "/ˈræbɪt/",
+      "meaning": "兔子",
+      "example": "The rabbit is white.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "rainy",
+      "phonetic": "/ˈreɪni/",
+      "meaning": "下雨的",
+      "example": "It's rainy today.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "read",
+      "phonetic": "/riːd/",
+      "meaning": "阅读",
+      "example": "I can read books.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "red",
+      "phonetic": "/red/",
+      "meaning": "红色的",
+      "example": "The apple is red.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "ride",
+      "phonetic": "/raɪd/",
+      "meaning": "骑（车）",
+      "example": "I can ride a bicycle.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "root",
+      "phonetic": "/ruːt/",
+      "meaning": "根",
+      "example": "The plant has roots.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "rose",
+      "phonetic": "/rəʊz/",
+      "meaning": "玫瑰花",
+      "example": "This is a red rose.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "meaning": "悲伤的",
+      "example": "He is sad.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "school",
+      "phonetic": "/skuːl/",
+      "meaning": "学校",
+      "example": "I go to school by bus.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "see",
+      "phonetic": "/siː/",
+      "meaning": "看见",
+      "example": "I can see a bird.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "seed",
+      "phonetic": "/siːd/",
+      "meaning": "种子",
+      "example": "The seed grows into a plant.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "seven",
+      "phonetic": "/ˈsevən/",
+      "meaning": "七",
+      "example": "I'm seven years old.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "she",
+      "phonetic": "/ʃiː/",
+      "meaning": "她",
+      "example": "She is my sister.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "shoe",
+      "phonetic": "/ʃuː/",
+      "meaning": "鞋子",
+      "example": "Put on your shoe.",
+      "unit": "M4U2"
+    },
+    {
+      "word": "shop",
+      "phonetic": "/ʃɒp/",
+      "meaning": "商店",
+      "example": "We go to the shop.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "shopping list",
+      "phonetic": "/ˈʃɒpɪŋ lɪst/",
+      "meaning": "购物单",
+      "example": "Make a shopping list.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "short",
+      "phonetic": "/ʃɔːt/",
+      "meaning": "矮的；短的",
+      "example": "He is short. / The pen is short.",
+      "unit": "M2U1/M1U2"
+    },
+    {
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "meaning": "唱歌",
+      "example": "She can sing.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "sister",
+      "phonetic": "/ˈsɪstə(r)/",
+      "meaning": "姐，妹",
+      "example": "This is my sister.",
+      "unit": "M2U2"
+    },
+    {
+      "word": "stand up",
+      "phonetic": "/stænd ʌp/",
+      "meaning": "起立",
+      "example": "Stand up, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "sit down",
+      "phonetic": "/sɪt daʊn/",
+      "meaning": "坐下",
+      "example": "Sit down, please.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "six",
+      "phonetic": "/sɪks/",
+      "meaning": "六",
+      "example": "I'm six years old.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "small",
+      "phonetic": "/smɔːl/",
+      "meaning": "小的",
+      "example": "This is a small cat.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "meaning": "太阳",
+      "example": "The sun is big.",
+      "unit": "M4U1"
+    },
+    {
+      "word": "stick",
+      "phonetic": "/stɪk/",
+      "meaning": "粘贴",
+      "example": "Stick the picture here.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "some",
+      "phonetic": "/sʌm/",
+      "meaning": "一些",
+      "example": "I have some apples.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "sunflower",
+      "phonetic": "/ˈsʌnflaʊə(r)/",
+      "meaning": "向日葵",
+      "example": "This is a sunflower.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "sunny",
+      "phonetic": "/ˈsʌni/",
+      "meaning": "晴朗的",
+      "example": "It's sunny today.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "supermarket",
+      "phonetic": "/ˈsuːpəmɑːkɪt/",
+      "meaning": "超市",
+      "example": "We go to the supermarket.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "sure",
+      "phonetic": "/ʃʊə(r)/",
+      "meaning": "（表同意）当然",
+      "example": "Sure, here you are.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "meaning": "游泳",
+      "example": "I can swim.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "table",
+      "phonetic": "/ˈteɪbl/",
+      "meaning": "桌子",
+      "example": "The book is on the table.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "tail",
+      "phonetic": "/teɪl/",
+      "meaning": "尾巴",
+      "example": "The dog has a long tail.",
+      "unit": "M2U3"
+    },
+    {
+      "word": "tall",
+      "phonetic": "/tɔːl/",
+      "meaning": "高的",
+      "example": "He is tall.",
+      "unit": "M2U1"
+    },
+    {
+      "word": "teacher",
+      "phonetic": "/ˈtiːtʃə(r)/",
+      "meaning": "老师",
+      "example": "This is my teacher.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "there",
+      "phonetic": "/ðeə(r)/",
+      "meaning": "在那里",
+      "example": "There is a book.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "ten",
+      "phonetic": "/ten/",
+      "meaning": "十",
+      "example": "I'm ten years old.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "that",
+      "phonetic": "/ðæt/",
+      "meaning": "那，那个",
+      "example": "That is a cat.",
+      "unit": "M3U1"
+    },
+    {
+      "word": "the",
+      "phonetic": "/ðə/",
+      "meaning": "（表特指）",
+      "example": "The book is red.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "this",
+      "phonetic": "/ðɪs/",
+      "meaning": "（介绍时用）这，这个",
+      "example": "This is my friend.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "they",
+      "phonetic": "/ðeɪ/",
+      "meaning": "他们",
+      "example": "They are my friends.",
+      "unit": "M4U2"
+    },
+    {
+      "word": "thin",
+      "phonetic": "/θɪn/",
+      "meaning": "瘦的；细的",
+      "example": "She is thin. / The pencil is thin.",
+      "unit": "M2U1/M4U3"
+    },
+    {
+      "word": "three",
+      "phonetic": "/θriː/",
+      "meaning": "三",
+      "example": "I'm three years old.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "to",
+      "phonetic": "/tuː/",
+      "meaning": "到，去",
+      "example": "I go to school.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "today",
+      "phonetic": "/təˈdeɪ/",
+      "meaning": "今天",
+      "example": "Today is Monday.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "toilet",
+      "phonetic": "/ˈtɔɪlət/",
+      "meaning": "厕所",
+      "example": "Where is the toilet?",
+      "unit": "M3U1"
+    },
+    {
+      "word": "too",
+      "phonetic": "/tuː/",
+      "meaning": "也",
+      "example": "I like apples too.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "toy",
+      "phonetic": "/tɔɪ/",
+      "meaning": "玩具",
+      "example": "I have a toy car.",
+      "unit": "M3U2"
+    },
+    {
+      "word": "trunk",
+      "phonetic": "/trʌŋk/",
+      "meaning": "树干",
+      "example": "The tree has a big trunk.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "tube",
+      "phonetic": "/tjuːb/",
+      "meaning": "试管",
+      "example": "She has some tubes.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "tune",
+      "phonetic": "/tjuːn/",
+      "meaning": "曲调",
+      "example": "This is a nice tune.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "two",
+      "phonetic": "/tuː/",
+      "meaning": "二",
+      "example": "I'm two years old.",
+      "unit": "M1U3"
+    },
+    {
+      "word": "under",
+      "phonetic": "/ˈʌndə(r)/",
+      "meaning": "在......下面",
+      "example": "The book is under the desk.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "very",
+      "phonetic": "/ˈveri/",
+      "meaning": "很，非常",
+      "example": "I'm very happy.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "warm",
+      "phonetic": "/wɔːm/",
+      "meaning": "温暖的",
+      "example": "It's warm today.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "we",
+      "phonetic": "/wiː/",
+      "meaning": "我们",
+      "example": "We are friends.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "well",
+      "phonetic": "/wel/",
+      "meaning": "好，对",
+      "example": "Very well, thank you.",
+      "unit": "M1U1"
+    },
+    {
+      "word": "wet",
+      "phonetic": "/wet/",
+      "meaning": "湿的",
+      "example": "The clothes are wet.",
+      "unit": "M4U3"
+    },
+    {
+      "word": "what",
+      "phonetic": "/wɒt/",
+      "meaning": "什么",
+      "example": "What's your name?",
+      "unit": "M1U2"
+    },
+    {
+      "word": "where",
+      "phonetic": "/weə(r)/",
+      "meaning": "（在）哪里",
+      "example": "Where is the classroom?",
+      "unit": "M3U1"
+    },
+    {
+      "word": "white",
+      "phonetic": "/waɪt/",
+      "meaning": "白色的",
+      "example": "The snow is white.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "who",
+      "phonetic": "/huː/",
+      "meaning": "谁",
+      "example": "Who is he?",
+      "unit": "M2U1"
+    },
+    {
+      "word": "wow",
+      "phonetic": "/waʊ/",
+      "meaning": "（表惊奇）哇，呀",
+      "example": "Wow, it's big!",
+      "unit": "M3U2"
+    },
+    {
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "meaning": "写",
+      "example": "Write your name.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "yellow",
+      "phonetic": "/ˈjeləʊ/",
+      "meaning": "黄色的",
+      "example": "The banana is yellow.",
+      "unit": "M3U3"
+    },
+    {
+      "word": "yes",
+      "phonetic": "/jes/",
+      "meaning": "是的，对",
+      "example": "Yes, I am.",
+      "unit": "M1U2"
+    },
+    {
+      "word": "you",
+      "phonetic": "/juː/",
+      "meaning": "你",
+      "example": "How are you?",
+      "unit": "M1U1"
+    },
+    {
+      "word": "your",
+      "phonetic": "/jɔː(r)/",
+      "meaning": "你的；你们的",
+      "example": "What's your name?",
+      "unit": "M1U2"
+    },
+    {
+      "word": "yummy",
+      "phonetic": "/ˈjʌmi/",
+      "meaning": "美味的",
+      "example": "The cake is yummy.",
+      "unit": "M1U3"
+    }
+  ]
+}
